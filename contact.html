@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SOLÉ</title>
+    <link rel="icon" type="image/x-icon" href="./images/favicon.ico" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <header id="header">
+        <div class="logo">
+          <h3><a href="./index.html">Solé</a></h3>
+        </div>
+        <i class="fas fa-bars menu-toggle" onclick="toggleMenu()"></i>
+        <nav id="navigation" class="navigation">
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./exhibitions.html">Exhibitions</a></li>
+            <li><a href="exhibitions.html#tickets">Tickets</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="socials">
+          <a href="#"
+            ><i class="fa-brands fa-square-instagram" style="color: #1b392a"></i
+          ></a>
+          <a href="#"
+            ><i class="fa-brands fa-facebook" style="color: #1b392a"></i
+          ></a>
+          <a href="#"
+            ><i class="fa-brands fa-tiktok" style="color: #1b392a"></i
+          ></a>
+        </div>
+      </header>
+      <main>
+        <section class="contact">
+          <div class="contact-content">
+            <div class="contact-img">
+              <img
+                src="./images/5.jpeg"
+                alt="Modern art exhibition inside SOLÉ"
+              />
+            </div>
+            <div class="contact-text">
+              <h5><span>H</span>ost an event</h5>
+              <form action="#" method="POST">
+                <label for="full-name">Full Name:</label>
+                <div class="inputbox">
+                  <input type="text" placeholder="Full Name" required />
+                </div>
+                <label for="email">Email:</label>
+                <div class="inputbox">
+                  <input type="email" placeholder="Email" required />
+                </div>
+                <label for="phone">Phone:</label>
+                <div class="inputbox">
+                  <input type="tel" placeholder="Phone number" required />
+                </div>
+                <label for="event-type">Event Type:</label>
+                <div class="inputbox" style="margin: 10px 0">
+                  <select required>
+                    <option value="">Select an event type</option>
+                    <option value="exhibition">Exhibition</option>
+                    <option value="workshop">Workshop</option>
+                    <option value="private-event">Private Event</option>
+                    <option value="corporate">Corporate Gathering</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+                <label for="date">Preferred Date:</label>
+                <div class="inputbox">
+                  <input type="date" required />
+                </div>
+                <label for="time">Preferred Time:</label>
+                <div class="inputbox">
+                  <input type="time" required />
+                </div>
+                <label for="guests">Number of Guests:</label>
+                <div class="inputbox">
+                  <input type="number" min="1" required />
+                </div>
+                <label for="message">Additional Information:</label>
+                <div class="inputbox">
+                  <textarea
+                    name=""
+                    id=""
+                    placeholder="Please tell us more about your event"
+                  ></textarea>
+                </div>
+                <div class="checkbox">
+                  <input type="checkbox" required />
+                  <label for="terms">
+                    I have read and agree to the
+                    <a href="#">Terms & Conditions</a>
+                  </label>
+                </div>
+                <button type="submit">Send</button>
+              </form>
+            </div>
+          </div>
+        </section>
+        <section class="location">
+          <div class="location-content">
+            <div class="location-info">
+              <h4>SOLÉ Modern Art & Event Space</h4>
+              <p>
+                1234 Aurora Lane <br />Metro District, CA 90000 United States
+              </p>
+            </div>
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6307.166104174289!2d-122.43739928837083!3d37.776373611950675!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808580a5506817e5%3A0x974b45672412fa15!2sAlamo%20Square%20Park!5e0!3m2!1sen!2sus!4v1763189146574!5m2!1sen!2sus"
+                width="450"
+                height="450"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+            <div class="hours-info">
+              <ul>
+                <li>Monday: Closed</li>
+                <li>Tuesday - Friday: 11AM - 7PM</li>
+                <li>Saturday: 10AM - 8PM</li>
+                <li>Sunday: 10AM - 6PM</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="footer">
+        <p>&copy 2025 <span class="logo-accent">SOLÉ</span></p>
+        <p>
+          Design and code by
+          <a href="https://www.linkedin.com/in/ukubatbekova/" target="_blank"
+            >Umsunai Kubatbekova</a
+          >
+        </p>
+        <div class="footer-socials">
+          <a href="#"
+            ><i class="fa-brands fa-square-instagram" style="color: #f5f5f5"></i
+          ></a>
+          <a href="#"
+            ><i
+              class="fa-brands fa-facebook"
+              style="color: #f5f5f5; margin-left: 10px"
+            ></i
+          ></a>
+          <a href="#"
+            ><i
+              class="fa-brands fa-tiktok"
+              style="color: #f5f5f5; margin-left: 10px"
+            ></i
+          ></a>
+        </div>
+      </footer>
+    </div>
+    <script>
+      function toggleMenu() {
+        const menu = document.getElementById("navigation");
+        menu.classList.toggle("active");
+      }
+    </script>
+  </body>
+</html>

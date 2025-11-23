@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SOLÉ</title>
+    <link rel="icon" type="image/x-icon" href="./images/favicon.ico" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <header id="header">
+        <div class="logo">
+          <h3><a href="./index.html">Solé</a></h3>
+        </div>
+        <i class="fas fa-bars menu-toggle" onclick="toggleMenu()"></i>
+        <nav id="navigation" class="navigation">
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./exhibitions.html">Exhibitions</a></li>
+            <li><a href="exhibitions.html#tickets">Tickets</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="socials">
+          <a href="#"
+            ><i class="fa-brands fa-square-instagram" style="color: #1b392a"></i
+          ></a>
+          <a href="#"
+            ><i class="fa-brands fa-facebook" style="color: #1b392a"></i
+          ></a>
+          <a href="#"
+            ><i class="fa-brands fa-tiktok" style="color: #1b392a"></i
+          ></a>
+        </div>
+      </header>
+      <main>
+        <section class="hero">
+          <div class="hero-content">
+            <h1>Welcome to SOLÉ<br />Modern Art & Event Space</h1>
+            <a href="./contact.html" class="btn">Host an Event</a>
+          </div>
+        </section>
+        <section class="about">
+          <div class="about-content">
+            <div class="about-text">
+              <h5><span>A</span>bout Us</h5>
+              <p>
+                At SOLÉ, we believe art is more than what you see — it’s what
+                you feel. Our space was created to spark emotion, encourage
+                curiosity, and provide a platform for artistic voices to shine.
+                From contemporary exhibitions to cultural gatherings, SOLÉ
+                invites visitors to experience creativity in all its forms.
+              </p>
+              <a href="./about.html" class="btn">Learn More</a>
+            </div>
+            <div class="about-img">
+              <img
+                src="./images/inside.jpeg"
+                alt="Solé inside interior design"
+              />
+            </div>
+          </div>
+        </section>
+        <section class="exhibitions">
+          <h5><span>U</span>pcoming events</h5>
+          <div class="exhibitions-content">
+            <div class="card">
+              <div class="card-image">
+                <img
+                  class="imgbx"
+                  src="./images/2.jpeg"
+                  alt="Architectural silence exhibition"
+                />
+              </div>
+              <div class="card-content">
+                <h6>Architectural Silence</h6>
+                <p>November 12-24</p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-image">
+                <img
+                  class="imgbx"
+                  src="./images/1.jpeg"
+                  alt="Lines in motion exhibition"
+                />
+              </div>
+              <div class="card-content">
+                <h6>Lines in motion</h6>
+                <p>January 10-22</p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-image">
+                <img
+                  class="imgbx"
+                  src="./images/3.jpeg"
+                  alt="Reflections exhibition"
+                />
+              </div>
+              <div class="card-content">
+                <h6>Reflections</h6>
+                <p>February 5-18</p>
+              </div>
+            </div>
+            <a href="./exhibitions.html" class="btn">View all</a>
+          </div>
+        </section>
+      </main>
+      <footer class="footer">
+        <p>&copy 2025 <span class="logo-accent">SOLÉ</span></p>
+        <p>
+          Design and code by
+          <a href="https://www.linkedin.com/in/ukubatbekova/" target="_blank"
+            >Umsunai Kubatbekova</a
+          >
+        </p>
+        <div class="footer-socials">
+          <a href="#"
+            ><i class="fa-brands fa-square-instagram" style="color: #f5f5f5"></i
+          ></a>
+          <a href="#"
+            ><i
+              class="fa-brands fa-facebook"
+              style="color: #f5f5f5; margin-left: 10px"
+            ></i
+          ></a>
+          <a href="#"
+            ><i
+              class="fa-brands fa-tiktok"
+              style="color: #f5f5f5; margin-left: 10px"
+            ></i
+          ></a>
+        </div>
+      </footer>
+    </div>
+    <script>
+      function toggleMenu() {
+        const menu = document.getElementById("navigation");
+        menu.classList.toggle("active");
+      }
+    </script>
+  </body>
+</html>

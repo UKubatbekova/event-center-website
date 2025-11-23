@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SOLÉ</title>
+    <link rel="icon" type="image/x-icon" href="./images/favicon.ico" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <header id="header">
+        <div class="logo">
+          <h3><a href="./index.html">Solé</a></h3>
+        </div>
+        <i class="fas fa-bars menu-toggle" onclick="toggleMenu()"></i>
+        <nav id="navigation" class="navigation">
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./exhibitions.html">Exhibitions</a></li>
+            <li><a href="exhibitions.html#tickets">Tickets</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="socials">
+          <a href="#"
+            ><i class="fa-brands fa-square-instagram" style="color: #1b392a"></i
+          ></a>
+          <a href="#"
+            ><i class="fa-brands fa-facebook" style="color: #1b392a"></i
+          ></a>
+          <a href="#"
+            ><i class="fa-brands fa-tiktok" style="color: #1b392a"></i
+          ></a>
+        </div>
+      </header>
+      <main>
+        <section class="about">
+          <div class="story-content">
+            <h5><span>O</span>ur Story</h5>
+            <div class="video-container">
+              <video src="./videos/ourStoryVideo.mp4" controls></video>
+            </div>
+            <p style="text-align: center; padding-top: 12px">
+              Art. Architecture. Experience. Community.
+            </p>
+          </div>
+          <div class="mission-content">
+            <h5><span>O</span>ur Mission</h5>
+            <p style="padding-left: 25px">
+              At SOLÉ, we believe that art is more than what hangs on the wall —
+              it’s an experience that unites people. <br />Our mission is to:
+            </p>
+            <ol style="padding-left: 50px">
+              <li>
+                <b>Support artists</b> — uplift both emerging and established
+                creators through exhibitions, performances, and collaborative
+                projects.
+              </li>
+              <li>
+                <b>Cultivate inclusivity</b> — create a welcoming space where
+                diverse voices, cultures, and perspectives intersect.
+              </li>
+              <li>
+                <b>Inspire dialogue</b> — host events and installations that
+                challenge perceptions and spark meaningful conversations.
+              </li>
+              <li>
+                <b>Foster creativity</b> — encourage experimentation,
+                collaboration, and innovation in all forms of artistic
+                expression.
+              </li>
+              <li>
+                <b>Promote cultural exchange</b> — connect local and global
+                communities through immersive, thought-provoking art
+                experiences.
+              </li>
+            </ol>
+          </div>
+          <div class="team-content">
+            <h5><span>O</span>ur People</h5>
+            <div class="team-cards">
+              <div class="team-card">
+                <img
+                  src="./images/portrait-founder.avif"
+                  alt="Portrait of Adrian Leclerc, Founder"
+                />
+                <p>
+                  <a href="mailto:aleclerc@example.com">Adrian Leclerc</a
+                  ><br /><b>Founder</b>
+                </p>
+              </div>
+              <div class="event-dir-card">
+                <img
+                  src="./images/portrait-eventDirector.avif"
+                  alt="Portrait of Lena Morin, Events Director"
+                />
+                <p style="text-align: center; margin-top: 15px">
+                  <a href="mailto:lmorin@example.com">Lena Morin</a><br /><b
+                    >Events Director</b
+                  >
+                </p>
+              </div>
+              <div class="team-card">
+                <img
+                  src="./images/portrait-curator.avif"
+                  alt="Portrait of Noah Imani, Curator"
+                />
+                <p>
+                  <a href="mailto:nimani@example.com">Noah Imani</a>
+                  <br /><b>Curator</b>
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="footer">
+        <p>&copy 2025 <span class="logo-accent">SOLÉ</span></p>
+        <p>
+          Design and code by
+          <a href="https://www.linkedin.com/in/ukubatbekova/" target="_blank"
+            >Umsunai Kubatbekova</a
+          >
+        </p>
+        <div class="footer-socials">
+          <a href="#"
+            ><i class="fa-brands fa-square-instagram" style="color: #f5f5f5"></i
+          ></a>
+          <a href="#"
+            ><i
+              class="fa-brands fa-facebook"
+              style="color: #f5f5f5; margin-left: 10px"
+            ></i
+          ></a>
+          <a href="#"
+            ><i
+              class="fa-brands fa-tiktok"
+              style="color: #f5f5f5; margin-left: 10px"
+            ></i
+          ></a>
+        </div>
+      </footer>
+    </div>
+    <script>
+      function toggleMenu() {
+        const menu = document.getElementById("navigation");
+        menu.classList.toggle("active");
+      }
+    </script>
+  </body>
+</html>
